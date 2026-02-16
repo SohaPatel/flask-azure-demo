@@ -1,4 +1,4 @@
-name: Deploy Flask to Azure from Master
+name: Deploy Flask to Azure from Main 
 
 on:
   push:
